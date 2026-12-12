@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Pepa · opciones</title>
+  <style>
+    body { margin: 0; font-family: system-ui, sans-serif; background: #FFF6E6; color: #3B2416; }
+    main { max-width: 520px; margin: 40px auto; padding: 24px; background: #fff; border: 2px solid #3B2416; border-radius: 18px; }
+    h1 { margin: 0 0 4px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px; }
+    h1 img { width: 48px; height: 48px; }
+    p { line-height: 1.5; }
+    label { display: block; font-weight: 600; margin: 18px 0 6px; }
+    input { width: 100%; box-sizing: border-box; font: inherit; padding: 10px 12px; border: 2px solid #3B2416; border-radius: 12px; }
+    .botones { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+    button { font: inherit; padding: 10px 16px; min-height: 44px; border-radius: 999px; border: 2px solid #3B2416; background: #F7C948; color: #3B2416; cursor: pointer; }
+    button.secundario { background: #fff; }
+    button:focus-visible, input:focus-visible { outline: 3px solid #D9921F; outline-offset: 2px; }
+    #estado { min-height: 1.5em; font-weight: 600; }
+    small { color: #6B4A33; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1><img src="img/icono-48.png" alt="">Pepa · opciones</h1>
+    <p>Para que Pepa converse contigo necesita una clave de <strong>Groq</strong>. La creas gratis en
+      <strong>console.groq.com/keys</strong> y empieza por <code>gsk_</code>.</p>
+    <label for="clave">Clave de Groq</label>
+    <input id="clave" type="password" autocomplete="off" spellcheck="false" placeholder="gsk_…">
+    <small>Se guarda sólo en este navegador. No se sube a GitHub ni entra a las páginas que visitas.</small>
+    <div class="botones">
+      <button id="guardar" type="button">Guardar y probar</button>
+      <button id="borrar" type="button" class="secundario">Borrar clave</button>
+    </div>
+    <p id="estado" role="status"></p>
+  </main>
+  <script src="opciones.js"></script>
+</body>
+</html>
